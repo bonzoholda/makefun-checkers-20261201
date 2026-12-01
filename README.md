@@ -8,8 +8,9 @@ evaluation. Deterministic: no clock, no unseeded randomness — the same
 position always gets the same move, so live play and replay agree.
 
 `main.py` is the whole engine (Python 3.13 standard library only), packed
-with lzma + base85 to fit the 4,096-byte limit. The readable source it was
-built from is the same algorithm, verified with perft 7/49/302/1469/7361/36768
+with the kit's `makefun compress` (LZMA) from the readable source
+`main_compact.py` to fit the 4,096-byte limit. The source it was built from
+is the same algorithm, verified with perft 7/49/302/1469/7361/36768
 (depth 1–6) and cross-checked move-for-move against checkers-lite.
 
 MIT license, see LICENSE.
